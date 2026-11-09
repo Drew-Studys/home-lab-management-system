@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Home-Lab Dashboard</title>
+    <link rel="stylesheet" href="style_backup.css">
+</head>
+<! Setting up the header, for the top of the dashboard, with uptime displayed below >
+
+<body>
+<! Assigning a parent class, room to all the child classes we built below to format the coordinate grid in html >
+<div class="room">
+
+    <h1>Home-Lab Dashboard</h1>
+
+<div class="uptime-display">
+    <div class="uptime-unit">
+        <span id="days">00</span>
+        <small>DAYS</small>
+</div>
+    <div class="uptime-unit">
+        <span id="hours">00</span>
+        <small>HOURS</small>
+</div>
+    <div class="uptime-unit">
+        <span id="minutes">00</span>
+        <small>MINS</small>
+</div>
+    <div class="uptime-unit">
+        <span id="seconds">00</span>
+        <small>SECS</small>
+</div>
+</div>   
+<! Formatting the top left monitor with the given statistics below >
+<div class = "top-left-monitor">
+	<p>CPU: <span id = "cpu">Loading...</span></p>
+	<p>RAM: <span id = "ram">Loading...</span></p>  
+
+	<h2>Disk Space:</h2> 
+	<progress value="63" max="100"></progress>
+</div>
+
+<div class = "top-right-monitor">
+	<p>Temperature: <span id = "temp">Unknown</span></p>
+
+</div>
+
+<div class = "bottom-left-monitor">
+	<h2>SyncThing File Info</h2>
+	<p>Current Status: <span id = "is_syncing">Not Syncing</span></p>
+	<p>Transfer Rate: <span id = "transfer_rate">0/Mbs</span></p>
+	<p>Folder Health: <span id = "folder_health">Healthy</span></p>
+</div>
+
+<! Setting up the bottom middle monitor with the given parameters and metrics >
+<div class = "bottom-middle-monitor">
+	<h2>Network Transfer Speeds</h2>
+	<p>Upload Speed: <span id = "uploads">Loading...</span></p>
+	<p>Download Speed: <span id = "downloads">Loading...</span></p>
+</div>
+
+</div>
+
+<script src="script.js?v=3"></script>
+</body>
+</html>

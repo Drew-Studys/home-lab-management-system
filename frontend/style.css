@@ -1,0 +1,29 @@
+
+/* Writing CSS from the ground up, selectors/background
+This targets the body element in my html file, which contains the dashboards visible content */
+
+body {
+	margin: 0;
+	overflow: hidden;
+}
+
+
+/*Now that the dashboard png I drew is in place, it's time to set up a coordinate system to 
+position elements and cards to specific locations!! */
+
+.room {
+    position: relative;
+
+    width: 100vw;
+
+    height: 100vh;
+
+    background-image: url("./assets/DashboardHome.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
